@@ -1,108 +1,149 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4F46E5,100:06B6D4&height=210&section=header&text=Hi%2C%20I'm%20ThongDH%20👋&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Engineer%20%E2%80%A2%20Systems%20%26%20Streaming%20Architect&descAlignY=62&descSize=17&animation=fadeIn" alt="Header Banner" />
+<!-- Custom Self-Hosted Enterprise Banner -->
+<img width="100%" src="./assets/banner.svg" alt="Do Hoang Thong — Enterprise ERP & Systems Infrastructure" />
 
-<!-- Animated Typing SVG -->
-<a href="https://github.com/hoangthong0612">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+high-concurrency+backend+%26+web+platforms+%E2%9A%A1;Go+%E2%80%A2+TypeScript+%E2%80%A2+Next.js+%E2%80%A2+Python+%E2%80%A2+Docker+%F0%9F%9A%80;Video+Streaming%2C+Fintech+%26+AI+Automation+Systems+%F0%9F%9B%A0%EF%B8%8F" alt="Typing SVG" />
-</a>
+<br/><br/>
 
-<br/>
-
-<!-- Contact & Quick Badges -->
+<!-- Contact & Status Badges -->
 <p align="center">
   <a href="mailto:hoangthongedm@gmail.com">
-    <img src="https://img.shields.io/badge/Email-hoangthongedm%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Business_Email-hoangthongedm%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Business Email" />
+  </a>
+  <a href="mailto:hoangthongedm@gmail.com?subject=ERP%20%26%20Infrastructure%20Consulting">
+    <img src="https://img.shields.io/badge/Consulting-ERP_%26_Infrastructure-059669?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open for Consulting" />
   </a>
   <a href="https://github.com/hoangthong0612">
     <img src="https://img.shields.io/github/followers/hoangthong0612?label=Followers&style=for-the-badge&logo=github&color=1E293B&logoColor=white" alt="GitHub Followers" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=hoangthong0612&label=PROFILE%20VIEWS&color=4F46E5&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=hoangthong0612&label=VIEWS&color=4F46E5&style=for-the-badge" alt="Profile Views" />
 </p>
 
 </div>
 
 ---
 
-### 👨‍💻 About Me
+<h3>
+  <img src="./assets/icons/briefcase.svg" width="18" height="18" align="absmiddle" alt="" />
+  &nbsp; About Me
+</h3>
 
-```ts
-const thongdh = {
-  location: "Vietnam 🇻🇳",
-  role: "Fullstack Engineer & Systems Architect",
-  focus: [
-    "High-Concurrency Backend & Microservices",
-    "Video Streaming Infrastructure (HLS / FFmpeg / Edge CDN)",
-    "Fintech / Insurtech Platforms & Payment Flows",
-    "AI-Assisted Developer Tooling & Automation",
-  ],
-  philosophy: "Clean architecture, measurable performance, zero guesswork.",
-};
-```
+Kỹ sư Phần mềm & Kiến trúc sư Hệ thống (**Solutions Architect**) tại Việt Nam, chuyên tư vấn, thiết kế và triển khai **Hệ thống ERP Doanh nghiệp**, **Hạ tầng Máy chủ / Cloud** và các **Nền tảng Phần mềm Vận hành (SaaS, E-Commerce, Fintech)**.
 
-- 🔭 Đang tập trung xây dựng các hệ thống web hiệu năng cao, hạ tầng **Video Streaming** và nền tảng **Fintech/SaaS**.
-- ⚡ Quan tâm đặc biệt đến **System Design**, tối ưu độ trễ (low-latency), bảo mật API và tự động hóa quy trình bằng AI.
-- 🤝 Luôn sẵn sàng trao đổi về kiến trúc phần mềm, Go/Next.js và các sản phẩm công nghệ thực chiến.
+> **Triết lý triển khai:** Kiến trúc rõ ràng — Hạ tầng ổn định — Tối ưu chi phí vận hành — Sẵn sàng mở rộng theo tăng trưởng doanh nghiệp.
+
+| Lĩnh vực trọng tâm | Giá trị mang lại cho doanh nghiệp |
+| :--- | :--- |
+| **Enterprise ERP (Odoo & Custom)** | Số hóa toàn diện quy trình Mua hàng, Bán hàng, Kho vận (WMS), Kế toán, Nhân sự (HRM) & CRM. |
+| **System Infrastructure & DevOps** | Thiết lập hạ tầng Cloud / On-Premise an toàn, chịu tải cao, tự động sao lưu và giám sát 24/7. |
+| **Custom Platforms & Integration** | Xây dựng Web/App, API trung tâm, cổng thanh toán (VietQR/Bank) và tự động hóa quy trình bằng AI. |
 
 ---
 
-### 🛠️ Tech Stack & Toolbox
-
-<div align="center">
-
-**Languages & Frameworks**
-
-[![Languages & Frameworks](https://skillicons.dev/icons?i=go,ts,js,py,php,nextjs,react,nodejs,tailwind&perline=9)](https://skillicons.dev)
-
-**Databases, Infrastructure & DevOps**
-
-[![Infra & DB](https://skillicons.dev/icons?i=postgres,redis,mysql,docker,nginx,linux,git,githubactions,cloudflare&perline=9)](https://skillicons.dev)
-
-</div>
-
----
-
-### 🚀 Core Focus Areas
+<h3>
+  <img src="./assets/icons/layers.svg" width="18" height="18" align="absmiddle" alt="" />
+  &nbsp; Enterprise Solutions &amp; Services
+</h3>
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h4>⚙️ Backend & Systems</h4>
-      <p>Thiết kế API chịu tải cao với <b>Go</b>, <b>Node.js</b>, <b>Python</b>; tối ưu PostgreSQL, Redis cache và kiến trúc hướng sự kiện.</p>
+    <td width="50%" valign="top">
+      <h4>
+        <img src="./assets/icons/layers.svg" width="16" height="16" align="absmiddle" alt="" />
+        &nbsp; Phát triển &amp; Triển khai ERP
+      </h4>
+      <ul>
+        <li>Tư vấn khảo sát nghiệp vụ, thiết kế và tùy biến <b>Odoo ERP</b> hoặc <b>Custom ERP</b> theo đặc thù ngành.</li>
+        <li>Phân hệ cốt lõi: <b>Bán hàng, Kho vận (WMS), Kế toán, Mua hàng, HRM, CRM</b>.</li>
+        <li>Tích hợp đồng bộ Hóa đơn điện tử, Ngân hàng (VietQR/Webhook), Sàn TMĐT và phần mềm kế toán.</li>
+      </ul>
     </td>
-    <td width="33%" valign="top">
-      <h4>☁️ DevOps, Cloud & Security</h4>
-      <p>Triển khai hạ tầng với <b>Docker</b>, <b>Nginx</b>, <b>CI/CD</b>, tối ưu hiệu năng hệ thống và bảo mật API ở quy mô production.</p>
+    <td width="50%" valign="top">
+      <h4>
+        <img src="./assets/icons/server.svg" width="16" height="16" align="absmiddle" alt="" />
+        &nbsp; Kiến trúc Hạ tầng &amp; DevOps
+      </h4>
+      <ul>
+        <li>Thiết kế và triển khai hạ tầng <b>Cloud / VPS / On-Premise</b> chuẩn production bằng <b>Docker</b> &amp; <b>Nginx</b>.</li>
+        <li>Tối ưu hiệu năng <b>PostgreSQL, Redis</b>, cân bằng tải (Load Balancing) và CDN.</li>
+        <li>Thiết lập <b>CI/CD</b>, chính sách Backup/Disaster Recovery tự động, bảo mật SSL/WAF và giám sát hệ thống.</li>
+      </ul>
     </td>
-    <td width="33%" valign="top">
-      <h4>✨ Modern Frontend & AI</h4>
-      <p>Phát triển giao diện tốc độ cao với <b>Next.js / TypeScript / Tailwind</b> và tích hợp workflow tự động hóa bằng AI Agent.</p>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>
+        <img src="./assets/icons/code.svg" width="16" height="16" align="absmiddle" alt="" />
+        &nbsp; Phát triển Phần mềm &amp; Hệ thống Web
+      </h4>
+      <ul>
+        <li>Xây dựng nền tảng <b>SaaS, E-Commerce, Cổng đối tác B2B</b> và API chịu tải cao với <b>Go, Python, Node.js</b>.</li>
+        <li>Giao diện quản trị &amp; trải nghiệm khách hàng tốc độ cao trên <b>Next.js, React, TypeScript</b>.</li>
+        <li>Thiết kế kiến trúc Microservices / Modular Monolith dễ bảo trì và bàn giao dài hạn.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>
+        <img src="./assets/icons/shield.svg" width="16" height="16" align="absmiddle" alt="" />
+        &nbsp; Tư vấn Kỹ thuật &amp; Tự động hóa
+      </h4>
+      <ul>
+        <li>Kiểm toán (Audit) mã nguồn, xử lý nghẽn cổ chai hiệu năng và nâng cấp bảo mật hệ thống sẵn có.</li>
+        <li>Tự động hóa luồng vận hành nội bộ, báo cáo dữ liệu thời gian thực và ứng dụng <b>AI Agent</b>.</li>
+        <li>Đồng hành cùng doanh nghiệp từ giai đoạn MVP đến vận hành thực tế ổn định.</li>
+      </ul>
     </td>
   </tr>
 </table>
 
 ---
 
-### 📊 GitHub Analytics
+<h3>
+  <img src="./assets/icons/cpu.svg" width="18" height="18" align="absmiddle" alt="" />
+  &nbsp; Technology Stack &amp; Infrastructure
+</h3>
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=hoangthong0612&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&count_private=true" alt="ThongDH GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hoangthong0612&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
+**Backend, ERP &amp; Frontend**
 
-<br/>
+[![Backend and Frontend](https://skillicons.dev/icons?i=py,go,ts,js,php,nextjs,react,nodejs,tailwind&perline=9)](https://skillicons.dev)
 
-<img src="https://streak-stats.demolab.com?user=hoangthong0612&theme=tokyonight&hide_border=true&background=0D1117&ring=4F46E5&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+**Database, Cloud &amp; DevOps**
 
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hoangthong0612&theme=tokyo-night&bg_color=0D1117&color=38BDF8&line=4F46E5&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
+[![Database and Infra](https://skillicons.dev/icons?i=postgres,redis,mysql,docker,nginx,linux,git,githubactions,cloudflare&perline=9)](https://skillicons.dev)
 
 </div>
 
 ---
 
+<h3>
+  <img src="./assets/icons/chart.svg" width="18" height="18" align="absmiddle" alt="" />
+  &nbsp; GitHub Activity &amp; Metrics
+</h3>
+
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4F46E5,100:0F172A&height=110&section=footer" alt="Footer Banner" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=hoangthong0612&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=818CF8&count_private=true" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hoangthong0612&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8" alt="Top Languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=hoangthong0612&theme=tokyonight&hide_border=true&background=0F172A&ring=4F46E5&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+
 </div>
+
+---
+
+<h3>
+  <img src="./assets/icons/mail.svg" width="18" height="18" align="absmiddle" alt="" />
+  &nbsp; Business Inquiries &amp; Collaboration
+</h3>
+
+Đang tìm kiếm đối tác kỹ thuật để **xây dựng hệ thống ERP**, **chuẩn hóa hạ tầng máy chủ** hoặc **phát triển sản phẩm phần mềm cho doanh nghiệp**? Hãy kết nối trực tiếp qua email:
+
+<p align="left">
+  <a href="mailto:hoangthongedm@gmail.com?subject=Trao%20doi%20hop%20tac%20ERP%20%2F%20Ha%20tang">
+    <img src="https://img.shields.io/badge/Contact_for_Business-hoangthongedm%40gmail.com-4F46E5?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact for Business" />
+  </a>
+</p>
