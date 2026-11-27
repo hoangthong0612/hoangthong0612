@@ -7,10 +7,10 @@
 
 <!-- Contact & Status Badges -->
 <p align="center">
-  <a href="mailto:hoangthongedm@gmail.com">
-    <img src="https://img.shields.io/badge/Business_Email-hoangthongedm%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Business Email" />
+  <a href="mailto:thongdh2001@gmail.com">
+    <img src="https://img.shields.io/badge/Business_Email-thongdh2001%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Business Email" />
   </a>
-  <a href="mailto:hoangthongedm@gmail.com?subject=ERP%20%26%20Infrastructure%20Consulting">
+  <a href="mailto:thongdh2001@gmail.com?subject=ERP%20%26%20Infrastructure%20Consulting">
     <img src="https://img.shields.io/badge/Consulting-ERP_%26_Infrastructure-059669?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open for Consulting" />
   </a>
   <a href="https://github.com/hoangthong0612">
@@ -143,7 +143,7 @@ Kỹ sư Phần mềm & Kiến trúc sư Hệ thống (**Solutions Architect**) 
 Đang tìm kiếm đối tác kỹ thuật để **xây dựng hệ thống ERP**, **chuẩn hóa hạ tầng máy chủ** hoặc **phát triển sản phẩm phần mềm cho doanh nghiệp**? Hãy kết nối trực tiếp qua email:
 
 <p align="left">
-  <a href="mailto:hoangthongedm@gmail.com?subject=Trao%20doi%20hop%20tac%20ERP%20%2F%20Ha%20tang">
-    <img src="https://img.shields.io/badge/Contact_for_Business-hoangthongedm%40gmail.com-4F46E5?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact for Business" />
+  <a href="mailto:thongdh2001@gmail.com?subject=Trao%20doi%20hop%20tac%20ERP%20%2F%20Ha%20tang">
+    <img src="https://img.shields.io/badge/Contact_for_Business-thongdh2001%40gmail.com-4F46E5?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact for Business" />
   </a>
 </p>
